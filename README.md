@@ -7,7 +7,7 @@
 _不是某家模型的薄包装。Provider、上下文、会话、工具、权限、执行隔离与扩展资产都有稳定边界——
 换模型，不丢本地会话，不丢 Harness 资产。_
 
-`v0.5.0` · TypeScript ESM · pnpm monorepo · Apache-2.0
+`v0.5.0` · TypeScript ESM · pnpm monorepo · MITNC-1.0
 
 </div>
 
@@ -607,7 +607,7 @@ npm 签名与权限声明不是运行时 containment。** 详见 [SECURITY.md](S
 
 ## License
 
-Apache-2.0。
+MITNC-1.0.
 
 ---
 
