@@ -1,7 +1,7 @@
 # FocusCode SDK 指南
 
 > **版本**：`@focuscode/sdk@0.5.0`
-> **状态**：生产可用（Apache-2.0）
+> **状态**: 生产可用（当前仓库许可证：MITNC-1.0）
 > **信息来源**：`packages/sdk/src/*.ts`、`packages/sdk/test/*.ts`、`examples/sdk/`
 > **最后更新**：2026-07-28
 
@@ -979,7 +979,7 @@ interface AgentRunResult {
 | **企业模式**          | ✅ fail-closed 硬约束                                 | ❌                               | ❌                   |
 | **审计型路径**        | ✅ Focus Kernel + Verifier                            | ❌                               | ❌                   |
 | **Provider 解耦**     | ✅ 五系国产 + 国际模型                                | ❌ 绑定 Claude                   | ✅ provider-agnostic |
-| **开源协议**          | ✅ Apache-2.0                                         | ❌ Anthropic Commercial Terms    | ✅ MIT               |
+| **许可证** | MITNC-1.0（当前仓库） | Anthropic Commercial Terms | MIT |
 
 ---
 
